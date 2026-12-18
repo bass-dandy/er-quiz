@@ -62,23 +62,21 @@
 	const { name, desc, image } = detailsByBoss[boss];
 </script>
 
-<div class="result">
+<div>
 	<h2>{name}</h2>
 	<img src={image} alt="" />
 	{desc}
 </div>
 
 <style>
-	.result {
-	}
 	h2 {
 		text-align: center;
-		margin: 0 0 16px;
-		font-size: 1.5rem;
+		margin: 0 0 var(--spacing-md);
+		font-size: var(--text-lg);
 	}
 	img {
 		width: 100%;
-		margin: 0 0 16px;
-		border-radius: 4px;
+		margin: 0 0 var(--spacing-md);
+		border-radius: var(--radius);
 	}
 </style>

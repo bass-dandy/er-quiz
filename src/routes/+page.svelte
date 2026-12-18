@@ -23,7 +23,7 @@
 	<h1>Which Elden Ring boss are you??? (official)</h1>
 	<div class="content">
 		{#if currentQuestion === null}
-			<button class="cta" onclick={() => { currentQuestion = 0 }}>
+			<button onclick={() => { currentQuestion = 0 }}>
 				Take the quiz!
 			</button>
 		{:else if currentQuestion < questions.length}
@@ -45,7 +45,6 @@
 			<div class="results">
 				<Result boss={getWinner()} />
 				<button
-					class="cta"
 					onclick={() => {
 						currentQuestion = 0;
 						scores = {};
@@ -59,16 +58,6 @@
 </main>
 
 <style>
-	:global(body) {
-		margin: 0;
-		padding: 0;
-		background: white;
-		color: black;
-		font-size: 1.125rem;
-	}
-	:global(button) {
-		font-size: 1.125rem;
-	}
 	main {
 		display: flex;
 		flex-direction: column;
@@ -77,44 +66,21 @@
 	h1 {
 		text-align: center;
 		padding: 0;
-		margin: 48px 0 32px;
-		font-size: 2rem;
+		margin: var(--spacing-xl) 0 var(--spacing-lg);
+		font-size: var(--text-xl);
 	}
 	.content {
 		position: relative;
-		width: 500px;
-		max-width: 100%;
 		display: flex;
 		justify-content: center;
-	}
-	.cta {
-		background: transparent;
-		border: 1px solid black;
-		color: black;
-		border-radius: 4px;
-		padding: 4px 16px;
-		cursor: pointer;
-	}
-	.cta:hover {
-		background: rgba(0, 0, 0, 0.1);
+		width: 500px;
+		max-width: 100%;
 	}
 	.results {
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		gap: 16px;
-	}
-	@media (prefers-color-scheme: dark) {
-		:global(body) {
-			background: black;
-			color: white;
-		}
-		.cta {
-			border-color: white;
-			color: white;
-		}
-		.cta:hover {
-			background: rgba(255, 255, 255, 0.2);
-		}
+		gap: var(--spacing-md);
+		padding-bottom: var(--spacing-xl);
 	}
 </style>

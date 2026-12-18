@@ -10,8 +10,8 @@
 
 <div
 	class="question"
-	in:fly={{x: 200}}
-	out:fly={{x: -200}}
+	in:fly={{x: 500}}
+	out:fly={{x: -500}}
 >
 	<h2>{question.text}</h2>
 	<ul>
@@ -38,17 +38,17 @@
 		width: 100%;
 		display: flex;
 		flex-direction: column;
-		padding-bottom: 48px;
+		padding-bottom: var(--spacing-xl);
 	}
 	h2 {
 		text-align: center;
-		margin: 0 0 16px;
-		font-size: 1.5rem;
+		margin: 0 0 var(--spacing-md);
+		font-size: var(--text-lg);
 	}
 	ul {
 		display: flex;
 		flex-direction: column;
-		gap: 8px;
+		gap: var(--spacing-sm);
 		list-style-type: none;
 		padding: 0;
 		margin: 0;
@@ -56,27 +56,17 @@
 	button {
 		display: flex;
 		flex-direction: column;
-		gap: 4px;
+		gap: var(--spacing-xs);
 		width: 100%;
 		padding: 0;
-		text-align: left;
-		cursor: pointer;
-		background: transparent;
-		border: 1px solid black;
-		border-radius: 4px;
-		color: black;
 		transition: transform 0.1s ease-out;
 	}
 	button:hover {
 		transform: scale(1.025);
+		background: transparent;
 	}
 	.button-text {
-		padding: 10px 15px;
-	}
-	@media (prefers-color-scheme: dark) {
-		button {
-			border-color: white;
-			color: white;
-		}
+		text-align: left;
+		padding: var(--spacing-sm) var(--spacing-md);
 	}
 </style>
