@@ -24,7 +24,7 @@
 	<div class="content">
 		{#if currentQuestion === null}
 			<button class="cta" onclick={() => { currentQuestion = 0 }}>
-				Begin
+				Take the quiz!
 			</button>
 		{:else if currentQuestion < questions.length}
 			{#key currentQuestion}
