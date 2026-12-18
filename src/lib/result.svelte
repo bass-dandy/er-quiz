@@ -39,7 +39,7 @@
 		},
 		maliketh : {
 			name: 'Maliketh, the Black Blade',
-			desc: 'Marika sowing: "Haha fuck yeah!!! Yes!!" Marika reaping: "Well this fucking sucks. What the fuck." And who has to pay for it? You, the family dog! Add it to her ever-growing list of crimes. You are smart, you are loyal, you are grateful, but you did eat part of the cursemark of death. Bad dog! Don\'t you know that Death\'s essence now seeps from the not-corpse of Godwyn, permeating the very roots of the Erdtree, forever seeking to rejoin the whole? Surprisingly smashable.',
+			desc: 'Marika sowing: "Haha fuck yeah!!! Yes!!" Marika reaping: "Well this fucking sucks. What the fuck." And who has to pay for it? You, the family dog! Add it to her ever-growing list of crimes. You are smart, you are loyal, you are grateful, but you did eat part of the cursemark of Death. Bad dog! Don\'t you know that Death\'s essence now seeps from the not-corpse of Godwyn, permeating the very roots of the Erdtree, forever seeking to rejoin the whole? Surprisingly smashable.',
 			image: MalikethImg,
 		},
 		placidusax: {
@@ -49,7 +49,7 @@
 		},
 		bayle: {
 			name: 'Bayle the Dread',
-			desc: 'Repeat after me: I am Bayle the Calm! I do not antagonize others for no reason at all! Everyone I\'ve ever met is very normal about me! I am not the source of anyone\'s life-altering physical or emotional trauma! I have not instigated an obsessive death march that will inevitably lead to anyone\'s mutual demise! I am not the problem! Smashable to some.',
+			desc: 'Repeat after me: I am Bayle the Calm! I do not antagonize others for no reason at all! Everyone I\'ve ever met is very normal about me! I am not the source of anyone\'s life-altering physical or emotional trauma! I have not instigated an obsessive death march that will inevitably lead to anyone\'s mutual demise! I am not the problem! And Melon and Rabbit definitely practiced fighting me! Smashable to some.',
 			image: BayleImg,
 		},
 		niall: {
@@ -69,10 +69,16 @@
 </div>
 
 <style>
+	.result {
+	}
 	h2 {
 		text-align: center;
+		margin: 0 0 16px;
+		font-size: 1.5rem;
 	}
 	img {
 		width: 100%;
+		margin: 0 0 16px;
+		border-radius: 4px;
 	}
 </style>

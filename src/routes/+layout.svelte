@@ -1,5 +1,4 @@
 <script lang="ts">
-	export const prerender = true;
 	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
 
@@ -8,6 +7,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Which Elden Ring boss are you?</title>
 </svelte:head>
 
 {@render children()}
