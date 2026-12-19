@@ -27,19 +27,35 @@ export const questions: Question[] = [
 		answers: [
 			{
 				text: "Evanescence - Bring Me To Life",
-				result: ["rellana", "maliketh"]
+				result: ["maliketh"],
+			},
+			{
+				text: "Panic! At the Disco - Nine in the Afternoon",
+				result: ["rellana"],
+			},
+			{
+				text: "They Might Be Giants - Dr. Worm",
+				result: ["rykard"],
+			},
+			{
+				text: "Chvrches - The Mother We Share",
+				result: ["messmer"],
 			},
 			{
 				text: "Talking Heads - Burning Down the House",
-				result: ["bayle", "messmer"]
+				result: ["bayle"],
 			},
 			{
 				text: "Sister Sledge - We Are Family",
-				result: ["niall", "rykard"]
+				result: ["niall"],
 			},
 			{
 				text: "Kero Kero Bonito - Waking Up",
-				result: ["placidusax", "putrescent"]
+				result: ["putrescent"],
+			},
+			{
+				text: "Blink 182 - I Miss You",
+				result: ["placidusax"],
 			},
 		]
 	},
@@ -93,12 +109,20 @@ export const questions: Question[] = [
 				result: ["messmer"]
 			},
 			{
+				text: "Godwyn",
+				result: ["niall"]
+			},
+			{
 				text: "Miquella",
-				result: ["niall", "putrescent"]
+				result: ["putrescent"]
 			},
 			{
 				text: "Florissax",
-				result: ["bayle", "placidusax"]
+				result: ["placidusax"]
+			},
+			{
+				text: "Igon",
+				result: ["bayle"]
 			},
 			{
 				text: "Tanith",

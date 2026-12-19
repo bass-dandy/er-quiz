@@ -44,7 +44,7 @@
 		},
 		placidusax: {
 			name: 'Dragonlord Placidusax',
-			desc: 'The ancient man-dragon, the true first Elden Lord, You have retreated to a space beyond time to take a big nap and maybe ask the gods who abandoned you "what the fuck". It could not possibly be more inconvenient for someone to find and kill you, so we can only assume that anyone doing that must have a really good reason! You\'re literally older than dirt and probably a little confused, so don\'t think too hard about how the multiple heads work. Smashable to some.',
+			desc: 'The ancient man-dragon, the true first Elden Lord. You have retreated to a space beyond time to take a big nap and maybe ask the gods who abandoned you "what the fuck". It could not possibly be more inconvenient for someone to find and kill you, so we can only assume that anyone doing that must have a really good reason! You\'re literally older than dirt and probably a little confused, so don\'t think too hard about how the multiple heads work. Smashable to some.',
 			image: PlacidusaxImg,
 		},
 		bayle: {
