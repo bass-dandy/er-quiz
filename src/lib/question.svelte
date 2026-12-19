@@ -17,7 +17,10 @@
 	<ul>
 		{#each question.answers as answer}
 			<li>
-				<button onclick={() => onSubmit(answer.result)}>
+				<button
+					class={{ 'image-button': answer.image }}
+					onclick={() => onSubmit(answer.result)}
+				>
 					{#if answer.text}
 						<div class="button-text">
 							{answer.text}
@@ -58,7 +61,6 @@
 		flex-direction: column;
 		gap: var(--spacing-xs);
 		width: 100%;
-		padding: 0;
 		transition: transform 0.1s ease-out;
 	}
 	button:hover {
@@ -67,6 +69,8 @@
 	}
 	.button-text {
 		text-align: left;
-		padding: var(--spacing-sm) var(--spacing-md);
+	}
+	.image-button {
+		padding: 0;
 	}
 </style>

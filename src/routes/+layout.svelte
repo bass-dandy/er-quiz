@@ -35,7 +35,7 @@
 		overflow-x: hidden;
 	}
 	:global(button) {
-		padding: var(--spacing-xs) var(--spacing-md);
+		padding: var(--spacing-md) var(--spacing-lg);
 		font-size: var(--text-base);
 		color: black;
 		background: transparent;
@@ -57,6 +57,11 @@
 		}
 		:global(button:hover) {
 			background: rgba(255, 255, 255, 0.2);
+		}
+	}
+	@media only screen and (min-width: 600px) {
+		:global(button) {
+			padding: var(--spacing-xs) var(--spacing-md);
 		}
 	}
 </style>
