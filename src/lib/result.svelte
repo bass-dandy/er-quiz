@@ -59,7 +59,7 @@
 		},
 	};
 
-	const { name, desc, image } = detailsByBoss[boss];
+	const { name, desc, image } = $derived(detailsByBoss[boss]);
 </script>
 
 <div>
